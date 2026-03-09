@@ -19,11 +19,11 @@
     "ops:report": "npx tsx ops/report/summarize.ts"
   },
   "devDependencies": {
-    "@types/node": "^20.11.0",
+    "@types/node": "^20.19.37",
     "eslint": "^8.57.0",
     "prettier": "^3.2.4",
     "tsx": "^4.7.0",
-    "turbo": "^2.3.0",
+    "turbo": "^2.8.14",
     "typescript": "^5.3.3"
   },
   "engines": {
